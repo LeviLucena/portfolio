@@ -5,6 +5,13 @@
 
 const projects = [
   {
+    title: 'Document Intelligence',
+    description: 'Aplicação de RAG para análise de documentos empresariais: o usuário envia PDFs, faz perguntas em linguagem natural e recebe respostas fundamentadas nos próprios documentos, com citação de arquivo e página. API em FastAPI com índice vetorial próprio (NumPy, busca por similaridade de cosseno), geração pelo Amazon Bedrock, métricas de latência, tokens e custo por pergunta, login com token assinado e interface em React. Inclui modo local sem custo para desenvolvimento; o provider Bedrock foi validado com simulação, ainda não contra a AWS real.',
+    technologies: ['Python', 'FastAPI', 'Amazon Bedrock', 'RAG', 'React', 'Vite', 'NumPy', 'Pydantic', 'Docker', 'Pytest'],
+    url: 'https://github.com/LeviLucena/Document-Intelligence',
+    category: 'Document AI'
+  },
+  {
     title: 'Elderly Vision',
     description: 'Visão computacional para acompanhar a mobilidade de idosos a partir de um vídeo comum de celular ou tablet. Estima a pose do corpo e transforma o movimento em medidas objetivas: repetições e tempo no teste de levantar da cadeira (30 s), equilíbrio em um pé e Timed Up and Go (TUG), com referências do CDC STEADI, modo ao vivo no navegador e vídeo anotado com painel de resultados. Protótipo de apoio ao acompanhamento por profissionais de saúde, sem substituir a avaliação clínica.',
     technologies: ['Python', 'FastAPI', 'OpenCV', 'ViTPose+', 'MediaPipe', 'VLM Run', 'FFmpeg', 'NumPy', 'Uvicorn', 'Matplotlib', 'Pillow', 'SAM 3.1', 'Gemma 4', 'JavaScript', 'HTML5', 'CSS', 'Conda'],
