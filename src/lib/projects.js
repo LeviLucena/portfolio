@@ -5,6 +5,27 @@
 
 const projects = [
   {
+    title: 'Espelho de Raio-X',
+    description: 'Espelho de raio-X que roda no navegador: usa a webcam para rastrear rosto, mãos e corpo em tempo real e sobrepõe um esqueleto 3D anatômico, com legendas em português para estudo de anatomia. Mostra crânio, cérebro, ossos das mãos, coluna, costelas e membros, com camadas ativáveis, modo raio-X ou sólido e lente que segue o dedo. Parte do X-Ray Mirror, de Hashem Al-Ghaili, com a adição do corpo inteiro, da tradução e das legendas. Ferramenta de estudo, não médica.',
+    technologies: ['JavaScript', 'three.js', 'MediaPipe', 'WebGL', 'HTML5', 'CSS', 'BodyParts3D'],
+    url: 'https://github.com/LeviLucena/Espelho-de-raio-X',
+    category: 'Computer Vision'
+  },
+  {
+    title: 'Atlas do Corpo Humano',
+    description: 'Atlas anatômico 3D interativo que roda no navegador, com mais de 2.200 estruturas individuais (ossos, órgãos, músculos, nervos e vasos) que podem ser giradas, ampliadas, selecionadas e afastadas em uma vitrine. Ao clicar em uma estrutura, o corpo fica translúcido em efeito raio-X e um painel mostra nome, sistema e estruturas relacionadas. Inclui busca por nome, atividades guiadas (Learn) e o modo Type it para treinar a nomenclatura. Modelos do BodyParts3D (CC BY 4.0).',
+    technologies: ['Three.js', 'WebGL', 'Vite', 'JavaScript', 'TypeScript', 'HTML5', 'CSS', 'Node.js', 'BodyParts3D'],
+    url: 'https://github.com/LeviLucena/atlas-corpo-humano',
+    category: 'EdTech'
+  },
+  {
+    title: 'Escritório IA',
+    description: 'Escritório virtual em 3D em que cada pessoa aparece como um avatar e mostra, em tempo quase real, o que está fazendo no computador (app em foco, apps abertos, ativo ou ausente), dividindo o espaço com agentes de IA. O escritório 3D é o agent-office (MIT); este projeto acrescenta o coletor em Python, empacotado em executável para Windows, que roda no PC de cada pessoa.',
+    technologies: ['Python', 'PyInstaller', 'Windows', 'Electron', 'Three.js', 'TypeScript', 'Vite', 'Fastify', 'Node.js', 'pnpm', 'Vitest'],
+    url: 'https://github.com/LeviLucena/agent-office',
+    category: 'Workplace Analytics'
+  },
+  {
     title: 'Document Intelligence',
     description: 'Aplicação de RAG para análise de documentos empresariais: o usuário envia PDFs, faz perguntas em linguagem natural e recebe respostas fundamentadas nos próprios documentos, com citação de arquivo e página. API em FastAPI com índice vetorial próprio (NumPy, busca por similaridade de cosseno), geração pelo Amazon Bedrock, métricas de latência, tokens e custo por pergunta, login com token assinado e interface em React. Inclui modo local sem custo para desenvolvimento; o provider Bedrock foi validado com simulação, ainda não contra a AWS real.',
     technologies: ['Python', 'FastAPI', 'Amazon Bedrock', 'RAG', 'React', 'Vite', 'NumPy', 'Pydantic', 'Docker', 'Pytest'],
