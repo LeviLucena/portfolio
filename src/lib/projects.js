@@ -6,7 +6,7 @@
 const projects = [
   {
     title: 'Equipamentos Médicos Interativos',
-    description: 'Figuras isométricas interativas de equipamentos hospitalares para ensinar como funcionam e apoiar a manutenção. Oito equipamentos em corte (bomba de infusão, monitor multiparamétrico, desfibrilador, aspirador, nebulizador, ressonância magnética, autoclave e concentrador de oxigênio), em que a pessoa opera, provoca uma falha e vê o que acontece, além de conhecer cada peça e treinar a ordem de desmontagem. Página inicial com busca e filtros por categoria, modelos de comportamento testados com o Node Test Runner e páginas HTML independentes, sem dependências nem serviços externos. Conteúdo didático e genérico, que não substitui o manual do fabricante.',
+    description: 'Figuras isométricas interativas de equipamentos hospitalares para ensinar como funcionam e apoiar a manutenção. Oito equipamentos em corte (bomba de infusão, monitor multiparamétrico, desfibrilador, aspirador, nebulizador, ressonância magnética, autoclave e concentrador de oxigênio), em que a pessoa opera, provoca uma falha e vê o que acontece, além de conhecer cada peça e treinar a ordem de desmontagem. Conteúdo didático e genérico, que não substitui o manual do fabricante.',
     technologies: ['JavaScript', 'Node.js', 'SVG', 'HTML5', 'CSS', 'Node Test Runner', 'Nginx'],
     url: 'https://github.com/LeviLucena/equipamentos-medicos',
     category: 'MedTech'
