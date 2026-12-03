@@ -5,6 +5,13 @@
 
 const projects = [
   {
+    title: 'Vigil of Black Iron',
+    description: 'Vigília de Ferro Negro: jogo 3D gótico medieval renderizado em ASCII que roda no navegador. A cena em Three.js, com luzes, sombras, animações e reflexo no lago, é convertida em caracteres em tempo real com Canvas 2D. Um cavaleiro enfrenta esqueletos e um chefe entre o castelo e a floresta, com mercador e loja, sons gerados por código e ranking salvo no navegador.',
+    technologies: ['JavaScript', 'Three.js', 'WebGL', 'Canvas 2D', 'Web Audio API', 'HTML5', 'CSS', 'glTF', 'localStorage', 'Python', 'Pillow', 'Node.js', 'Claude Code', 'itch.io'],
+    url: 'https://levizau.itch.io/vigil-of-black-iron',
+    category: 'Game Development'
+  },
+  {
     title: 'Equipamentos Médicos Interativos',
     description: 'Figuras isométricas interativas de equipamentos hospitalares para ensinar como funcionam e apoiar a manutenção. Oito equipamentos em corte (bomba de infusão, monitor multiparamétrico, desfibrilador, aspirador, nebulizador, ressonância magnética, autoclave e concentrador de oxigênio), em que a pessoa opera, provoca uma falha e vê o que acontece, além de conhecer cada peça e treinar a ordem de desmontagem. Conteúdo didático e genérico, que não substitui o manual do fabricante.',
     technologies: ['JavaScript', 'Node.js', 'SVG', 'HTML5', 'CSS', 'Node Test Runner', 'Nginx'],
